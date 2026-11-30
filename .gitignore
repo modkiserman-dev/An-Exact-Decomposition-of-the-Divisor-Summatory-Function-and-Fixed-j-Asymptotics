@@ -1,8 +1,8 @@
-# LaTeX build directory
-paper/build/
+# LaTeX build directories (any paper, including the template)
+**/paper/build/
 
-# Wrong-place PDF generated inside paper/
-paper/main.pdf
+# Wrong-place PDF generated inside a paper/ folder
+**/paper/main.pdf
 
 # LaTeX auxiliary files
 *.aux

@@ -1,0 +1,16 @@
+$pdf_mode = 1;
+
+# Put all LaTeX-generated output into build/
+$out_dir = 'build';
+$aux_dir = 'build';
+
+$interaction = 'nonstopmode';
+$halt_on_error = 1;
+
+# File name (without .pdf) of the PDF copied to the paper folder
+# (papers/<Paper_Title>/). Set it to the paper's title.
+my $pdf_name = 'Paper_Title';
+
+# Copy the final PDF to the paper folder after successful compilation.
+# The generated build/main.pdf remains a build artifact.
+$success_cmd = 'cmd /c copy /Y "build\main.pdf" "..\\' . $pdf_name . '.pdf" && if exist "..\main.pdf" del /F /Q "..\main.pdf"';

@@ -8,7 +8,6 @@
 *.gitignore text eol=lf
 *.gitattributes text eol=lf
 latexmkrc text eol=lf
-paper/latexmkrc text eol=lf
 
 # PDF files are binary
 *.pdf binary
